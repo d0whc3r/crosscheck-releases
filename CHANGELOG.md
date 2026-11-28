@@ -8,7 +8,39 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [0.6.1] - 2026-11-28
 
-Crosscheck 0.6.1 is available for macOS and Linux.
+### Added
+
+- Show each review in three tabs: **Brief**, **Changes**, and **Review**. The header keeps **Post review** as its one primary action, and moves Refresh, Worktree, Clear PR, and Close review into a menu.
+- Guide each review from the **Brief**: a verdict with the next step, **Prepare review** to write the briefing and the reading plan in one run, and the **Reading plan**, **Briefing**, and **Quiz** sections, each with a running indicator on its tab.
+- Write a structured briefing: the summary and the why, the claims of the author checked against the code, what changes, a **What to check** list, open questions with **Work it out**, behavior before and after, the call flow, and an AI score. Show the AI briefing and the description of the author in separate tabs.
+- Order the **Changes** file list by the reading plan, with a Plan or Tree switch.
+- Triage AI findings, GitHub threads, and your drafts in one inbox on the **Review** tab, with filters, groups, and the J, K, A, and D keys. Dismiss a finding with a reason that the PR keeps.
+- Write a comment from a finding or reply to a thread on one **Compose** screen, with the finding, the thread, the debate, and the AI answers as sources, and AI actions such as Shorten, Add suggestion, and Change the tone.
+- Keep many chat conversations per PR, each started from the whole PR, a message, a finding, or an answer, with the engine, model, and effort of each answer.
+- Show a stack rail on every tab of a PR in a native GitHub stack, with the state, the checks, and your progress of each layer, and the stack actions in one menu. Move between layers with Shift+J and Shift+K.
+- Pick the adversary engine of **Dispute with adversary**.
+- Filter the file tree, mark a file as reviewed from its row or with Space, and mark or fold every file from the tree menu.
+- List every earlier review in **Previous reviews**, also failed and stopped ones, and open them while a review runs.
+- Download the repository list in batches during onboarding, so the palette and the repository picker show repositories sooner.
+
+### Changed
+
+- Download updates in the background and show **Restart to update** when the download is ready. Offer the changelog once after restarting.
+- Keep the file tree always visible, show a chain of single folders as one row, and show the comment and finding counts after the file name. The file tree no longer lists the files of the other PRs of a stack.
+- Collapse the side panel to an icon rail instead of hiding it, and move **Open in a window** and the collapse button into its tab row.
+- Show the running review with each stage and its time, and one panel per engine whose sections line up with the other engine. Show the run configuration in a collapsible section at the end of the view.
+- Use the full width for the Brief and the Review tab, and size the Brief columns from the space they have.
+- Keep the flame style for **Start review** and AI work in progress only.
+- Show **New** in the chat only when it starts a new conversation.
+- Redesign the website and the user guide, and capture every screenshot again from the current app.
+
+### Fixed
+
+- Keep every earlier AI review of a PR. A finished review deleted the earlier runs and their findings.
+- Show the drafts of an earlier review of an older commit when you open it.
+- Align the Stop button and the engine picker in the header of each Brief section.
+- Keep write permissions when installing from the macOS disk image, and detach the disk image after an error.
+- Retry starting a process when the system reports the file as busy.
 
 ## [0.5.0] - 2026-11-27
 
@@ -214,4 +246,5 @@ Crosscheck 0.6.1 is available for macOS and Linux.
 - **Token containment**: Keep the GitHub token in memory only and exclude it from AI CLI environments, logs, error messages, and exported settings.
 - **Safe rendering and path validation**: Escape untrusted PR and AI text, sanitize Markdown before rendering, enforce a strict Content Security Policy, and reject symlinks or config paths that escape repository and worktree boundaries.
 
+[0.6.1]: https://github.com/d0whc3r/crosscheck-releases/releases/tag/v0.6.1
 [0.5.0]: https://github.com/d0whc3r/crosscheck-releases/releases/tag/v0.5.0
