@@ -8,7 +8,21 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [0.6.2] - 2026-11-30
 
-Crosscheck 0.6.2 is available for macOS and Linux.
+### Added
+
+- Delete earlier reviews one by one from **Previous reviews**, or all at once with **Delete all reviews**. The confirmation lists each run with pending items. A running review stops first, and the draft comments and chats of its findings stay.
+- Show the images of a PR description, and open any image of a Markdown view in an expanded preview, also from the keyboard.
+- Play the workflow film on the website, and show the Verify, refinement, and review merge screens in the user guide.
+
+### Changed
+
+- Show the PR or folder details above the review tabs, so the tabs stay apart from the details at every width.
+- Keep the status of each open review visible in the expanded sidebar, and move **Local folders** to a row at the end of **Open reviews**.
+
+### Fixed
+
+- Keep **Start review** on, and list what blocks it in a warning above the button. Before, the button was off with no reason for a local folder with no chosen change, a missing engine, or an engine with a problem.
+- Give the buttons of a confirmation dialog, such as **Stop session**, the same height as other buttons of their size.
 
 ## [0.6.1] - 2026-11-28
 
