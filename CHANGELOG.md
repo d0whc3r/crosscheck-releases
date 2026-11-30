@@ -6,6 +6,26 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+## [0.7.0] - 2026-11-30
+
+### Added
+
+- Search up to five other repositories of the account from the **Reading plan**. Crosscheck searches the last commit of each selected clone for the symbols that the diff declares, and the AI sees only the matches. The plan shows the status of each repository, and a notice when one of them moves to a new commit.
+- Ask **Check affected callers** on a selected change. The AI lists the callers and consumers outside the diff and says which ones break.
+- Show the question of each AI answer above the answer in the **Compose** sources.
+- Confirm before you remove a draft comment, from the draft card, the comment field, or a detached draft.
+
+### Changed
+
+- Ask for a reproduction test before **Verify**, **Challenge**, or **Expand** confirms a finding. Challenge and the critique of an adversarial review use the same falsification rules, and a guard refutes a claim only when it runs before the failure.
+- Make AI reviews read the consumers of each changed value, list deleted guards, flag weakened test gates and broken promises of the description, and keep the severity at the impact they show.
+- Keep identifiers, numbers, and the trigger condition in **Shorten**, and name what deleted code protected in **Explain change**.
+
+### Fixed
+
+- Show the + and - markers of the diff in every theme. Seven themes hid them, so color was the only sign of an added or a deleted line, and the high contrast themes drew them over the first character of the code.
+- Merge the selected sources into one structured comment or reply. Before, the result read as the messages one after the other, and a merge on a GitHub thread lost the thread.
+
 ## [0.6.2] - 2026-11-30
 
 ### Added
