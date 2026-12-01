@@ -6,6 +6,25 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+## [0.7.1] - 2026-12-01
+
+### Added
+
+- Post the drafts of every review of a pull request together. When you open **Post review…**, a draft of an older commit whose lines did not change moves to the current commit and joins the post. The dialog lists each draft that stays out, with the reason.
+- Show the + and - markers of the diff with **Settings > Appearance > Show + and - markers in diffs**.
+
+### Changed
+
+- Keep the review that you pick in **Previous reviews** for the pull request, also after you open another one or restart the app. The **Changes** tab shows its findings, and the **Brief** keeps the newest review.
+- Pick the related repositories of the **Reading plan** with the same selector as the PR explorer, with a clearer explanation of what the search reads and what it can miss.
+- Hide the + and - markers of the diff by default, because the color of each line marks the change.
+- Keep the drafts of older commits after a post and after **Clean & close review**. They stay until you discard them.
+
+### Fixed
+
+- Keep the sidebar collapsed or expanded when you open or leave a review.
+- End long reading plan titles in the **Changes** file list with an ellipsis and show them in full in a tooltip, so the list no longer scrolls sideways.
+
 ## [0.7.0] - 2026-11-30
 
 ### Added
