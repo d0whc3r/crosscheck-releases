@@ -4,6 +4,29 @@ All notable changes to Crosscheck are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 0.8.0 - 2026-12-01
+
+### Added
+
+- Read the Jira ticket of a pull request. Crosscheck finds the ticket keys in the title, the body, the branch, and the commits, and reads the parents up to the epic, the siblings, the children, the linked issues, the web links, and the linked pull requests. Turn it on or off in **Settings > Tickets**. The Jira API token stays in a private file of the account.
+- Show the ticket in a **Ticket** tab of the **Briefing** section, with a card for the root ticket and its parents and folded groups of the related tickets.
+- Write a ticket brief with the requirements of the ticket. The briefing checks each requirement against the diff and lists the changes that no ticket asks for.
+- Read the Confluence, Notion, and Figma documents that the pull request and its tickets link, with read-only tools, in Claude Code, Codex, OpenCode, and Antigravity. Claude Code uses your claude.ai connectors first. Sign each CLI in to a document server from **Settings > Tickets**.
+- Use the ticket and its links as context of an AI review. A **Context** stage reads the ticket and its documents once, and each engine gets the result in its prompt. When the stage fails, the review goes on without it and the report says why.
+- Leave tickets and links out of the AI context with **Leave out of the context** in the **Ticket** tab.
+- Suggest the bound repositories that the pull request or its tickets link in **Related repositories**.
+- Open ticket keys, linked pull requests, and links of GitHub, Jira, Confluence, Figma, Notion, and claude.ai in the browser. A link to another host shows as text.
+- Open the issue forms of the public repository with **Send feedback** in the sidebar.
+
+### Changed
+
+- Highlight code in the diff and in Markdown with the grammars and the color rules that GitHub uses. A `//` comment between TSX props now shows as a comment.
+
+### Fixed
+
+- Keep the Crosscheck tools available to Antigravity CLI reviews.
+- Start a review when another build of Crosscheck shares the data folder.
+
 ## 0.7.1 - 2026-12-01
 
 ### Added
