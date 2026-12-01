@@ -4,9 +4,7 @@ All notable changes to Crosscheck are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
-
-## [0.7.1] - 2026-12-01
+## 0.7.1 - 2026-12-01
 
 ### Added
 
@@ -25,7 +23,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - Keep the sidebar collapsed or expanded when you open or leave a review.
 - End long reading plan titles in the **Changes** file list with an ellipsis and show them in full in a tooltip, so the list no longer scrolls sideways.
 
-## [0.7.0] - 2026-11-30
+## 0.7.0 - 2026-11-30
 
 ### Added
 
@@ -45,7 +43,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - Show the + and - markers of the diff in every theme. Seven themes hid them, so color was the only sign of an added or a deleted line, and the high contrast themes drew them over the first character of the code.
 - Merge the selected sources into one structured comment or reply. Before, the result read as the messages one after the other, and a merge on a GitHub thread lost the thread.
 
-## [0.6.2] - 2026-11-30
+## 0.6.2 - 2026-11-30
 
 ### Added
 
@@ -63,7 +61,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - Keep **Start review** on, and list what blocks it in a warning above the button. Before, the button was off with no reason for a local folder with no chosen change, a missing engine, or an engine with a problem.
 - Give the buttons of a confirmation dialog, such as **Stop session**, the same height as other buttons of their size.
 
-## [0.6.1] - 2026-11-28
+## 0.6.1 - 2026-11-28
 
 ### Added
 
@@ -99,7 +97,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - Keep write permissions when installing from the macOS disk image, and detach the disk image after an error.
 - Retry starting a process when the system reports the file as busy.
 
-## [0.5.0] - 2026-11-27
+## 0.5.0 - 2026-11-27
 
 ### Added
 
@@ -116,7 +114,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 - Explain how to fix the install when you check for updates while Crosscheck runs from a read-only location, such as the disk image on macOS or a read-only folder for the AppImage, instead of failing after the download.
 
-## [0.4.1] - 2026-11-26
+## 0.4.1 - 2026-11-26
 
 ### Added
 
@@ -135,7 +133,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 - Keep the comment composer anchored beside the selected element while scrolling a rendered HTML preview, and show a "Selecting..." label while element selection is active.
 
-## [0.4.0] - 2026-11-26
+## 0.4.0 - 2026-11-26
 
 ### Added
 
@@ -173,7 +171,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - Serve rendered HTML previews from pinned git commits with `X-Content-Type-Options: nosniff` and a strict Content Security Policy that blocks network access and disables page scripts by default.
 - Reject unapproved repository instruction files across both review runs and all AI actions.
 
-## [0.3.0] - 2026-11-23
+## 0.3.0 - 2026-11-23
 
 ### Added
 
@@ -214,7 +212,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - Pass the application data directory explicitly to the built-in MCP server so AI CLIs running with an isolated `HOME` can locate their task files.
 - Restore the side panel in the main window whenever a detached panel window closes, even if the detached window page failed.
 
-## [0.2.2] - 2026-11-19
+## 0.2.2 - 2026-11-19
 
 ### Added
 
@@ -227,7 +225,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - Clear project trust approvals, finished in-memory runs, and cached history, session, and settings data when removing a local folder, and allow removing folders that no longer exist on disk without failing on git cleanup.
 - Serialize worktree locking around local folder removal, snapshots, preparation, shells, review marks, and project approvals, and block folder removal while a finished review task is still writing results.
 
-## [0.2.1] - 2026-11-19
+## 0.2.1 - 2026-11-19
 
 ### Changed
 
@@ -241,7 +239,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - Stop active agent, shell, and preparation terminal sessions, delete runs, history, and quiz data, clear saved local drafts and cached queries, and navigate back to the start page when removing a local folder.
 - Stop preparation terminal sessions alongside agent and shell sessions when cleaning up a pull request worktree.
 
-## [0.2.0] - 2026-11-19
+## 0.2.0 - 2026-11-19
 
 ### Added
 
@@ -284,7 +282,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - Require user approval of new or modified repository instructions (`AGENTS.md` or `CLAUDE.md`) before enabling AI review start.
 - Pass pull request and folder metadata to preparation commands via `CROSSCHECK_*` environment variables rather than interpolating untrusted values into command lines.
 
-## [0.1.0] - 2026-11-16
+## 0.1.0 - 2026-11-16
 
 ### Added
 
@@ -302,6 +300,3 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - **Untrusted PR isolation**: Disable git hooks on every git call, start AI CLIs outside the worktree with restricted read scopes and no shell or write access, and require explicit approval before running preparation commands or loading repository skills, plugins, and MCP servers.
 - **Token containment**: Keep the GitHub token in memory only and exclude it from AI CLI environments, logs, error messages, and exported settings.
 - **Safe rendering and path validation**: Escape untrusted PR and AI text, sanitize Markdown before rendering, enforce a strict Content Security Policy, and reject symlinks or config paths that escape repository and worktree boundaries.
-
-[0.6.1]: https://github.com/d0whc3r/crosscheck-releases/releases/tag/v0.6.1
-[0.5.0]: https://github.com/d0whc3r/crosscheck-releases/releases/tag/v0.5.0
