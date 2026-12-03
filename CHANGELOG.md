@@ -4,6 +4,48 @@ All notable changes to Crosscheck are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 1.1.0 - 2026-12-03
+
+### Added
+
+- Keep Crosscheck in the system tray, with the pull requests that wait for you and the review activity. Closing the window hides it.
+- Choose up to three engines for simple tasks in **Settings**. Reply drafts, rewrites, and the draft chat start on the first one whose CLI is ready. Every engine picker shows the shortcuts **A**, **B**, and **S1** to **S3**.
+- Open **About Crosscheck** for the version, the platform, the data folder, and links to the website, the release notes, and the issue form. Open **Settings…** from the app menu with Cmd+, or Ctrl+,.
+- Run health checks from **Tools & connections**: git, gh, tmux, the GitHub and Jira sign-ins, the sign-in and the trust question of each AI CLI, and a Codex sandbox self test that spends no tokens. The first review of an app session runs them once and warns about a failed check.
+- See one card for each engine that fails, with the last lines of its CLI. **Copy report** copies the app, the CLI, the model, the stage, the exit status, and the output, with the credentials masked.
+- Check the Jira and Notion tokens when you save them, and again with **Check token**. Each document provider shows the sign-in state of each CLI.
+- Add the **Tickets** and **Check the setup** steps to the setup wizard.
+- Ask the AI about the review body in **Post review**. **Summarize the changes**, **Write an approval**, **Shorten**, and **Expand with reasons** answer as a thread, with the actions of a thread answer. **Use this answer** replaces the body, and you can undo it. Select answers, then **Add to the body** or **Combine into the body**.
+- Mark the files with your own comments in the file tree.
+- Move the drafts of an earlier commit to the new head after a push, with an **Outdated** badge. Each AI answer of such a draft names the commit that it read.
+- List the running review first in **Previous reviews**, with a **Running** badge, and go back to its live output.
+- Resize the columns of the PR explorer with a drag or the arrow keys, and collapse its details panel to a rail. A double click resets a column.
+- Resize the repository list column of **Repositories**.
+- Mark the open reviews that have no activity, and close them in one step.
+- Add **Save and leave** to the dialog of unsaved settings.
+- Show the model and the effort of an engine badge in its tooltip.
+- Show a busy card for each engine that answers in a chat.
+- Show the running sources, the selection tools, and **Show in diff** in **Add as draft**.
+- Explain the AI note, and preview it under each included comment.
+
+### Changed
+
+- Show **Tools & connections** as one row for each program, account, folder, and AI CLI, in groups, with a health column, one **Check all** button, and a summary of the problems. The health checks run only when you select **Check all**. The setup gate and the setup wizard use the same rows.
+- Name a preset in **Configuration of this run** only when the run used it unchanged. An edited preset reads "None. Started from …, edited", and a dispute with the adversary names the disputed run.
+- Keep your manual comments across review runs. An excluded draft stays visible, but no draft count includes it.
+- Show the previews of thread comments as Markdown.
+- Show only the stages that the type of the review runs. A stage that the run skipped shows as skipped.
+- Mark the **Pinned** and **All repositories** headers of **Repositories** more strongly.
+- Keep the sidebar menus in view, and scroll only the open reviews. **Local folders** stays in view.
+- Close the scan result of a projects folder after a few seconds.
+- Leave the settings of local folders out of a configuration export.
+- Show the pointer cursor on every element that you can click.
+
+### Fixed
+
+- Start Codex in its file system sandbox when its binary is a symbolic link.
+- Leave the Claude Code footer of a pull request body out of its links.
+
 ## 1.0.0 - 2026-12-02
 
 ### Added
