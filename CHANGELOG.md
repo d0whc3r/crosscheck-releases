@@ -4,6 +4,42 @@ All notable changes to Crosscheck are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 1.0.0 - 2026-12-02
+
+### Added
+
+- Ask about each comment and each AI answer from its own footer, with **Ask** and the engine picker. The question box opens under the message it names, and Escape, **Cancel**, or a sent question closes it.
+- Fold the replies of an AI answer with a click on the line at their left. The folded line shows their count and engines, such as "2 replies · Claude, Codex".
+- Show the first reply under an AI answer, and the others with **View N more replies**. A running reply always shows.
+- Show one AI answer and its replies with **Focus this branch**, under a path back to the whole thread.
+- See a running AI answer at a glance: it shows **Answering**, the time since it started, and a moving line on its top edge.
+- Undo **Remove answer**. The notice names the answer and its replies, and **Delete** removes them now. The removal is final after 8 seconds, and the count waits while the pointer or the keyboard focus is on the notice.
+- Run the Write actions on every AI answer, also on a Verify or Challenge answer with no proposed text.
+- List every conversation of a finding in **Add as draft**: the initial reviews, the critique, and the rebuttal of the debate, the refine chats, the rewrites, and the answer of each Verify and Challenge.
+- See which AI action runs on each thread of the review, such as "Running · Verify the finding", in the inbox and in the diff.
+- Keep the verdict of a dismissed finding, such as Confirmed, next to the reason of the dismissal.
+- Link the ticket, the requirement, or the document that an AI text rests on, so the reader of a posted comment can check the source.
+- Choose the tickets and links to include in the context of the briefing and the review, with **Select all** and **Unselect all**. The **Ticket** tab and the review setup share one choice for each pull request.
+- Check for updates at startup and then every hour.
+
+### Changed
+
+- Write a merged comment as one finding: the point, the reason, the failure scenario, the other cases, the evidence, and the fix. The comment never names a model, an engine, or an author. With no AI action, the selected messages join as plain paragraphs.
+- Read the Jira ticket of a pull request when the pull request opens and when a review starts, with no click. A failed read keeps the saved ticket.
+- Reopen the section of **Settings** that you left.
+- Keep a document server sign-in in **Settings > Tickets**, with its state.
+- Keep the focus on the file tree row that j and k select.
+- Remove the First run sessions of the terminal when they exit.
+
+### Removed
+
+- The J, K, A, and D keys of the review inbox.
+
+### Fixed
+
+- Show thin themed scrollbars in every engine of the webview.
+- Sign OpenCode in to a document server in standalone mode.
+
 ## 0.8.0 - 2026-12-01
 
 ### Added
