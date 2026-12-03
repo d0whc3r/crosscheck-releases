@@ -1,46 +1,20 @@
 name: Bug report
 description: Report a problem with Crosscheck.
+labels: ["bug"]
 body:
   - type: markdown
     attributes:
-      value: |
-        Search existing issues before submitting. Remove tokens and private code from logs and screenshots. For a suspected vulnerability, follow [SECURITY.md](https://github.com/d0whc3r/crosscheck-releases/security/policy).
+      value: Remove tokens and private code from logs or screenshots. Report security issues privately via [SECURITY.md](https://github.com/d0whc3r/crosscheck-releases/security/policy).
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue, how to reproduce it if you can, and add screenshots or logs.
+    validations:
+      required: true
   - type: input
-    id: version
+    id: environment
     attributes:
-      label: App version or source commit
-      description: Include the version or commit you built from.
-    validations:
-      required: true
-  - type: input
-    id: os
-    attributes:
-      label: Operating system and version
-      placeholder: macOS 15, Ubuntu 24.04, or another system
-    validations:
-      required: true
-  - type: textarea
-    id: steps
-    attributes:
-      label: Steps to reproduce
-      description: Describe how to reach the problem from the start.
-    validations:
-      required: true
-  - type: textarea
-    id: expected
-    attributes:
-      label: Expected behavior
-    validations:
-      required: true
-  - type: textarea
-    id: actual
-    attributes:
-      label: Actual behavior
-      description: Include the error text and screenshots when useful.
-    validations:
-      required: true
-  - type: textarea
-    id: tools
-    attributes:
-      label: Related tools and logs
-      description: If relevant, include the git, gh, tmux, AI CLI, model, or editor versions and sanitized logs.
+      label: Environment
+      description: Crosscheck version and operating system, if relevant.
+      placeholder: e.g. Crosscheck 0.x.x, macOS 15
