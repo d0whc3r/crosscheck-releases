@@ -4,6 +4,12 @@ All notable changes to Crosscheck are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 1.2.2 - 2026-12-04
+
+### Fixed
+
+- Write each call of an AI engine to the call log of the review before the next step reads it, so a review no longer misses a call that the engine made. The reproduction test of a critique and a saved Jira token are written in full before they are used.
+
 ## 1.2.1 - 2026-12-04
 
 ### Added
