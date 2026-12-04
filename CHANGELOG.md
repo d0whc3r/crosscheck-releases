@@ -4,6 +4,17 @@ All notable changes to Crosscheck are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 1.2.1 - 2026-12-04
+
+### Added
+
+- Score each AI finding from 1 to 100 for how sure each engine is that the issue is real: in its review, in its critique, and in its rebuttal. The finding shows the score of each engine and a final score, and each consensus list puts the highest final score first. The **Scores** row of a report shows the mean score of each engine at each step.
+- Start a new review from the configuration of a previous review with **Copy configuration** in **Previous reviews**.
+
+### Fixed
+
+- Apply the extra instructions of a review to each finding, also when the engine retries after a missing skill. A review reuses earlier findings only when their extra instructions match.
+
 ## 1.2.0 - 2026-12-04
 
 ### Added
