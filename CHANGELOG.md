@@ -4,6 +4,28 @@ All notable changes to Crosscheck are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 1.2.0 - 2026-12-04
+
+### Added
+
+- Mark an AI finding in the inbox of the **Review** tab with **Commented by others** and a thread count when other people already commented on its lines.
+- Let the adversarial critic prove a finding with a reproduction test, which Crosscheck runs on the head of the pull request.
+- List the running AI requests of each open review in the sidebar, with a link to each session.
+- Remember the last location, filters, selection, and scroll of each section for the app session.
+- Open a pull request from the list with one click on its state icon, its number, or its title.
+- Go back from the terminal of **Worktrees** to the view that opened it.
+- Check the document servers and the MCP servers on **Tools & connections**. The checks cover only the servers that Crosscheck uses: its own server, the document server of each ticket connector, and the servers of the skill groups and the review presets.
+- Check that Claude Code trusts the worktree clone before each AI action. The sign-in status of each CLI shows apart from its detail.
+
+### Changed
+
+- Show **Generate** of the briefing and of the review plan next to the engine picker. **Stop** takes its place while it runs.
+- Classify claude.ai/code/artifact links as Claude artifacts.
+
+### Fixed
+
+- Check the Claude Code trust of the clone itself. A trusted folder above a clone no longer passes the check, so a session no longer asks again.
+
 ## 1.1.0 - 2026-12-03
 
 ### Added
