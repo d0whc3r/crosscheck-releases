@@ -4,6 +4,30 @@ All notable changes to Crosscheck are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 1.3.0 - 2026-12-07
+
+### Added
+
+- Open **Statistics** from the rail or the command palette to see how many AI findings you posted or dismissed. The **Acceptance** tab has one row for each repository, mode, and engine, with the reasons of each dismissal, and the **Repository** filter applies to both tabs.
+- Teach a review rule to a repository: on a finding that you dismissed as **Wrong** or **Not worth it**, choose **Propose a rule**. The AI writes a candidate rule, which you edit and approve in the **Learned rules** tab of **Statistics**. Each active rule goes into the next reviews of its repository. You can disable, enable, or delete a rule there.
+- Filter the findings of the inbox by lowest severity and, for an adversarial run, by verdict list. The filter stays after a restart, shows how many findings it hides, and **Show all** clears it.
+- Press `v` in the file tree to mark the selected file as reviewed or not reviewed. Press `Shift+V` to mark it and go to the next file that is not reviewed.
+- Save the findings of a finished run as a JSON file with **Export JSON** on the run line of the inbox. The file holds the pull request, the head commit, the engines, and each finding with its list, score, and triage.
+- See pull requests that you reviewed and whose author pushed new commits since in the new first lane of the queue, **Returned to you**.
+- See an **Agent** badge on a pull request that a coding agent opened, whose last commit has an AI co-author, or whose label marks it as written by AI. The badge shows in the PR header and on queue cards, and its tooltip gives the reason.
+- See a risk marker on the files of the file tree and of the review plan that touch authentication, cryptography, a database migration, a CI workflow, or a dependency manifest, that other people own in CODEOWNERS, that change a public API with no test change, or that changed in 10 or more commits in the last 90 days. The tooltip of the file gives each reason.
+- See the size of a review before you start it: the files, the changed lines, the tokens of the diff, and the engine runs.
+
+### Changed
+
+- Each queue card shows your last review of the pull request, such as **You approved, new commits since**, and the size of the change.
+- Refuse a review of a diff with more than 300 files or 20,000 changed lines. Leave files out in **Preview context**, or review a smaller part.
+
+### Security
+
+- Remove HTML comments and invisible characters, such as zero-width and bidirectional control characters, from pull request and ticket text before it reaches an AI engine, because a reader on GitHub or Jira does not see them. **Preview context** shows how many it removed.
+- Update `serde_json` to fix the advisories RUSTSEC-2026-0649 and RUSTSEC-2026-0650.
+
 ## 1.2.2 - 2026-12-04
 
 ### Fixed
