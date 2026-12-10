@@ -4,6 +4,20 @@ All notable changes to Crosscheck are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 1.4.1 - 2026-12-10
+
+### Changed
+
+- The code of the app is split into smaller functions with tests, and the behavior stays the same. Each frontend function has a complexity of 10 or less, and the duplicated code dropped from 37 copies to 21.
+- The Rust crates have more tests. The orchestration commands of the app run in tests with a real tmux runner and a fake Claude Code, and mutation testing checks the changed code: 163 mutants caught and 4 left.
+
+### Fixed
+
+- A review of a local folder that is a linked worktree, made with `git worktree add`, no longer stops at **Claude Code needs your answer first.** when you trust its main checkout. Claude Code reads the trust of a linked worktree from its main checkout, and Crosscheck now does the same.
+- A batch that you delete stays deleted when its last review saves at the same time.
+- **Clone** refuses a repository that is bound to a local clone already, instead of a second clone.
+- The ticket keys of a pull request include the keys in the commit messages of its bound clone.
+
 ## 1.4.0 - 2026-12-10
 
 ### Added
