@@ -4,6 +4,30 @@ All notable changes to Crosscheck are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 1.4.0 - 2026-12-10
+
+### Added
+
+- Run the check commands of a repository before each review. Add them in **Check commands** of the repository settings, such as `pnpm test` with a display name. **Start review** asks you to approve them for each head commit, and the **Check results** section of the report shows each result with its output. A failed check or a timeout does not stop the review.
+- Check each requirement of the linked ticket in the new **Checklist** tab of the review side panel. Each row shows the AI coverage, such as **Covered** or **Missing**, with links to the evidence in the diff, and a check mark that you set and that stays after a restart. Set **Acceptance criteria field** in **Settings > Tickets** to read the requirements from a Jira field. Without it, the checklist uses the ticket brief.
+- Open **File overlap matrix…** from the menu of the stack rail to see which files the pull requests of a stack share. Select a cell to open the file in that pull request.
+
+### Changed
+
+- The **Statistics** view has charts and filters. Filter by time range, repository, engine, and model, or select a bar of the **Engines** or **Modes** chart to filter by it. The filters stay in the URL, and **Reset filters** clears them. The **Acceptance** tab is now **Overview**, and the **Learned rules** tab shows the count of candidate rules.
+- The **Since last review** scope shows only the changes of the pull request after a rebase or a force push, without the changes of the base branch.
+- Bars show proportions in more places: the kept and excluded size of **Preview context**, the consensus of an adversarial run in the report header, the progress and severity of a batch, the read progress of each stack layer, the file roles of a diff in the review overview, and the disk usage of the worktrees by status. A finding of an adversarial run shows the range of the confidence of its engines.
+
+### Fixed
+
+- An action that started under one GitHub account, such as a cancel, a stop, or a change to a learned rule, no longer changes the data of another account after you switch accounts.
+- An engine card keeps its fields when you remove another engine card.
+- The hint of the confirmed findings names **Add as draft…** and **Post review**, and the ticket checklist points to the **Brief** tab.
+
+### Security
+
+- Read `AGENTS.md`, `CLAUDE.md`, and `REVIEW.md` from the base commit of a pull request, so a pull request cannot change the rules of its own review. **Preview context** shows the file and the commit of each one, and the review waits until you approve each file.
+
 ## 1.3.0 - 2026-12-07
 
 ### Added
