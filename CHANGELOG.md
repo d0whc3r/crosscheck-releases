@@ -4,6 +4,30 @@ All notable changes to Crosscheck are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 1.5.0 - 2026-12-12
+
+### Added
+
+- Let an external AI drive Crosscheck through the control MCP server, started with `crosscheck mcp --control`. Turn on each permission group in the **External AI control** section of **Settings**, and ask to confirm each call. Each client gets its own token, and an audit log records each call. The tools find repositories and pull requests, read and change the settings, run reviews and batches, manage watches, Revisit notes, triage, and drafts, and open the post dialog. Only the **Post** button of the dialog posts a review.
+- Merge a stack from the stack rail with the new **Merge** button. The dialog shows the merge plan and asks for confirmation. The rail lists the saved merge records, and you can dismiss a record with the **Unknown** state.
+- The review setup opens with a **Context** section that lists each source that the review reads: the diff and the PR text, the GitHub threads, the ticket, the skills, the MCP servers, the repository instructions, and the preparation results. **What the review sends** sums the sizes and the engine runs, with **Preview prompts…**.
+- The PR review reads the GitHub review threads and the PR conversation. You can leave out threads and messages, or filter them, in the review setup.
+- A finding that is already on GitHub shows as **Already on GitHub**, and Crosscheck never posts it twice.
+- A run warns when the preparation or check commands change tracked files of the worktree.
+
+### Changed
+
+- Each AI answer uses only the given material and cites it. The briefing, the review plan, the context pack, the ticket brief, and the answers show their citations as **Sources**, and show **Not enough information** when the material is not enough.
+- The evidence of each finding must quote the code of the head commit. A finding whose evidence is outside its lines is marked.
+- The **Review plan** tab opens on a toolbar and the steps. The current step is open, and the other steps fold.
+
+### Fixed
+
+- A review run keeps the context that you chose. A new run reuses an earlier run or an agent session only with the same ticket and related repositories.
+- A missing pull request shows **This item does not exist**, instead of a missing access to the repository.
+- The post dialog shows the comments outside the diff.
+- Process starts and tmux commands stay stable under load on macOS, and the MCP connector check no longer fails after the Claude Code CLI updates itself.
+
 ## 1.4.1 - 2026-12-10
 
 ### Changed
