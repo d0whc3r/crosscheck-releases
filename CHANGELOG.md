@@ -4,6 +4,33 @@ All notable changes to Crosscheck are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 1.6.0 - 2026-12-15
+
+### Added
+
+- An external AI client that sends a progress token gets a progress notification every 15 seconds while a control call waits for your answer in the ask dialog or the post dialog, so the client does not time out.
+- **Configuration of this run** in the report shows the reviewed commit, the thread filters, and the repository instruction files that the run read, in the **Setup**, **Context**, and **Preparation** groups.
+
+### Changed
+
+- An engine pick in one AI action or chat of a review becomes the default of every place of the same kind in that pull request or folder, and it stays after a restart. Research actions, such as the chat and Verify, share one pick, and simple tasks share another. Set the engine of a pull request with no pick in **AI actions engine for new PRs** in **Settings**.
+- The **Context** section of the review setup leaves out bot threads by default with **No bots**, and the thread list has **All**, **None**, and **Invert**.
+- **Copy fix prompt** shows a status line next to the review actions that names the copied comments and files, or the copy error.
+- A review start checks its blockers once, so the start of a local folder review takes one snapshot instead of up to three.
+
+### Fixed
+
+- The **External AI control** section of **Settings** loads again. It stayed at **Reading the control settings…**, so you could not turn on the control, choose the permission groups, or add a client.
+- The chat shows the busy card of the engine while it answers a starter question of the overview, such as **What are the riskiest changes?**, or a question of the briefing. When the question fails, the chat shows the failure with **Retry**.
+- The **Repository instructions** row shows the instruction files after the worktree opens, and shows the error of a failed read.
+- A symbolic link at `AGENTS.md`, `CLAUDE.md`, or `REVIEW.md` reads the file that it points to in the base commit of the pull request.
+- The length limits of the Revisit note, the watch name, the control client name, and the label filter count the same way in the form and in the app. A text with emoji that the form accepts no longer fails when you save it, and the messages say that some emoji count as two.
+
+### Security
+
+- An error of an External AI control tool, and the scan error of a new scan root, show `<path>` in place of each local path.
+- A kept side or a resumed AI session runs only in the folder of its account and pull request. A run from the old folder layout is refused, OpenCode refuses a link that points outside the pull request folder, and a read of Antigravity CLI outside its workspace shows as a question that needs your answer.
+
 ## 1.5.0 - 2026-12-12
 
 ### Added
