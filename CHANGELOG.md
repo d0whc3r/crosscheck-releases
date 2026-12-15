@@ -4,6 +4,19 @@ All notable changes to Crosscheck are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 1.7.0 - 2026-12-15
+
+### Added
+
+- A review that ends with no findings on a clean pass shows a **No findings** panel in the inbox with **Approve this PR**. The button opens the post dialog with Approve selected, and nothing posts before you click. A failed engine, a failed check, a review of an older commit, or your own PR shows the reason instead.
+- The **Context** preview and the staged and unstaged files of a local folder show the files as a folder tree. A folder checkbox keeps or leaves out every file under it, and **All**, **Inverse**, and **None** act on the files that the filter shows.
+- The review setup shows a notice for a ticket with 10 or more items, with the counts of tickets, links, and documents and their share of the size estimate. It names the related repositories that the next plan searches, and the run summary lists them and marks a plan of an older commit.
+
+### Changed
+
+- The approval of the project sources of a repository moves out of the skills picker into a warning banner at the top of the review setup, with an **Approve** button. The banner names every skill, MCP server, settings file, and instructions file that it approves. The batch start dialog shows the same banner for each repository and folder that waits.
+- A batch uses the screens of the single review: the setup shows the context choice, a size estimate, and the start blockers of each target, and each item shows the stages, the engine activity, and the inbox, with filter, dismiss, draft, and open in the diff. The batch post shows the review event, the drafts, and the **Already on GitHub** check for each PR, and posts only when you click.
+
 ## 1.6.0 - 2026-12-15
 
 ### Added
