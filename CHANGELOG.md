@@ -4,6 +4,19 @@ All notable changes to Crosscheck are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 1.8.0 - 2026-12-16
+
+### Added
+
+- Control a running batch from its toolbar and queue in **Batches**: collapse the **Batch runs** sidebar to a narrow rail or drag to resize it, use **Pause after active** to let running reviews finish before pausing, open the **Stop** menu for **Stop after active** or **Stop now**, and exclude a queued item, stop an active item, or include or retry a skipped, failed, or cancelled item from its row.
+- See the head commit status in the pull request header: the current head SHA (or `worktree -> head` when new commits exist), a **Latest** or **New commits** badge, the time of the last check, and a **Check** or **Update to latest** button to fetch new commits and update the worktree.
+- Let an external AI client run AI actions and threads through the control MCP server with the new **AI actions and threads** permission group in **Settings > External AI control**. Clients can run finding, comment, and diff-line actions, start and continue PR chats, and generate briefings, review plans, and quizzes, with every result saved in the PR threads and history of the app.
+- Expand the control MCP server to 64 tools across six permission groups: read reviewed PRs, diffs, pinned files, finding threads, chats, briefings, batches, learned rules, and local folders; manage learned rules; pause, resume, exclude, requeue, or retry batch items; mark a PR as reviewed; and delete finished review runs.
+
+### Changed
+
+- Replace the direct **Rerun on the new commit** and **Rerun on the selection** buttons with a warning banner (**New commit since the last review** or **Selection changed since the last review**) that shows the reviewed and current commits so you can adjust the configuration before starting a new review.
+
 ## 1.7.0 - 2026-12-15
 
 ### Added
