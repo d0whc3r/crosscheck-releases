@@ -4,6 +4,13 @@ All notable changes to Crosscheck are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 1.8.1 - 2026-12-16
+
+### Changed
+
+- Require confirmation before deleting a batch from the toolbar in **Batches**: clicking the delete button opens a dialog that names the batch and confirms that individual review runs and comments on GitHub stay.
+- Replace the hollow square icon on stop buttons across **Batches**, **AI Hub**, **Review**, preparation rows, and **Worktrees** with a circle-stop icon so stop controls do not look like checkboxes.
+
 ## 1.8.0 - 2026-12-16
 
 ### Added
