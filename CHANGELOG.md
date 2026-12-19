@@ -4,6 +4,23 @@ All notable changes to Crosscheck are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 1.9.0 - 2026-12-19
+
+### Added
+
+- Sign in to document servers with Antigravity CLI from **Settings > Tickets**. Choose **Sign in** for your provider and finish in the CLI’s `/mcp` menu.
+
+### Changed
+
+- Start a review even when the diff may exceed the AI model’s context window. Review and batch setup now warn you and let you continue or select fewer files.
+- Hover over more icon buttons or focus them with the keyboard to see what they do, including how to delete a preset or remove an engine from a comparison.
+
+### Fixed
+
+- Show which GitHub thread filters are active in **AI Hub > Context**.
+- Recognize an existing Codex OAuth sign-in and keep using it when another configuration lists the same document server under a different name.
+- Save a **Revisit** note in one step and flag oversized notes in the pull request details before saving.
+
 ## 1.8.1 - 2026-12-16
 
 ### Changed
