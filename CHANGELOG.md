@@ -4,6 +4,12 @@ All notable changes to Crosscheck are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 1.9.1 - 2026-12-21
+
+### Fixed
+
+- Wrap tab rows across **Review**, the side panel, briefings, and **Settings** when the window is narrow so every tab stays visible without sideways scrolling.
+
 ## 1.9.0 - 2026-12-19
 
 ### Added
