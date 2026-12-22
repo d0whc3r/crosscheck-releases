@@ -4,6 +4,17 @@ All notable changes to Crosscheck are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 1.10.0 - 2026-12-22
+
+### Added
+
+- Ask a decision model on your computer for a **Second opinion** on an AI finding. Turn it on in **Settings > Local models** and choose Ollama, LM Studio, or llama.cpp. The finding then shows how likely it is to be real, as advice that changes no score and posts nothing. The connections to LM Studio and llama.cpp follow their documentation and are not tested on a real server. The suggested model, `nimble-v3`, allows noncommercial use only.
+
+### Fixed
+
+- Stop the review from reloading without end when the report of a finished AI review does not load. The error now shows **Try again** in **Review** and in the findings of a stack.
+- Show the error message and the exit status of an AI CLI that stops right after it starts, which could get lost on Linux.
+
 ## 1.9.1 - 2026-12-21
 
 ### Fixed
