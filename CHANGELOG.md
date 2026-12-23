@@ -4,6 +4,41 @@ All notable changes to Crosscheck are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 1.11.0 - 2026-12-23
+
+### Added
+
+- See which decision models fit your server in **Settings > Local models**, with the size, the license, and an install command to copy for each one. The page also explains what a second opinion can and cannot tell you.
+- Keep the **Second opinion** of a finding after a restart. The inbox row shows it, such as **2nd opinion · 92% real**, and you can open other findings while the model works.
+- See in each batch item which skills and MCP servers of the preset it left out, and why.
+
+### Changed
+
+- Open Crosscheck only once for the same data. A second copy says **Crosscheck is already open** and closes, so it no longer runs the same reviews and batches again.
+- Check the exact preparation and check commands of each pull request and folder before you start a batch, with the pull request author next to them. A review runs only the command lines that you saw when you approved them.
+- Take the skills and MCP servers of the preset groups into a batch, as a single review does.
+- Let an external AI client draft a reply to a review thread with `run_comment_action` and its `threadId`. `run_finding_action` no longer offers `reply`.
+
+### Fixed
+
+- Continue a paused batch after a restart with **Resume**, **Retry failed**, or **Requeue**. **Retry failed** keeps the batch paused. Batches that you paused in an earlier version cannot continue, so start them again.
+- Stop all the work of a review when you select **Stop**, including its preparation command, and keep a deleted review from coming back.
+- Keep the proof steps, the ticket links, and the first review of each engine when an adversarial review continues after a restart or when you retry one engine.
+- Find matches for a watch with no repository, and keep apart two pull requests with the same number in different repositories.
+- Read the history of repositories that show commit signatures, and count changes in files with accents in their names.
+- Say that an account has no access to a repository instead of showing a general error. A related ticket that you cannot read no longer stops the others from loading.
+- Return to the exact reading place in **All files**, and scroll to the file that you select.
+- Stop repeated reloads when the repository list, the review list, or the detection of the AI CLIs fails. Each one now shows **Try again**.
+- Show no finding count when a report does not load, instead of **0 findings**.
+- Check on Linux that the AppImage folder allows writing before an update downloads.
+- Open more tooltips with the keyboard, including cut titles and paths. Filters that do not apply to local pull requests are now off and say why.
+
+### Security
+
+- Keep the MCP server configuration of an Antigravity CLI session, which can hold tokens, out of reach of the other AI engines that review the same pull request.
+- Delete the temporary configuration files of AI sessions, which can hold tokens, when a session stops, fails to start, or is left behind by a crash.
+- Keep pull request text, terminal output, and model answers out of the app log.
+
 ## 1.10.0 - 2026-12-22
 
 ### Added
