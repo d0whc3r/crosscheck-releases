@@ -4,6 +4,12 @@ All notable changes to Crosscheck are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 1.11.1 - 2026-12-25
+
+### Changed
+
+- Update the libraries that Crosscheck uses. This version adds no features and changes no workflows.
+
 ## 1.11.0 - 2026-12-23
 
 ### Added
