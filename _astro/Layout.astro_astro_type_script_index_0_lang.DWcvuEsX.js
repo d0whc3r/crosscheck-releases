@@ -1,0 +1,1 @@
+import{t as e}from"./webmcp.B7hGNK7O.js";await e();
